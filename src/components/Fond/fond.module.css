@@ -1,0 +1,42 @@
+.fond {
+  position: fixed;
+  inset: 0;
+  z-index: -1;              /* derrière tout le contenu */
+  pointer-events: none;     /* n'empêche aucun clic */
+  overflow: hidden;
+  --mx: 0;
+  --my: 0;
+}
+
+/* la couche extérieure réagit à la souris */
+.position {
+  position: absolute;
+  transform: translate(
+    calc(var(--mx) * var(--p) * -30px),
+    calc(var(--my) * var(--p) * -30px)
+  );
+  transition: transform 0.4s ease-out;
+}
+
+/* la couche intérieure flotte */
+.symbole {
+  display: block;
+  font-family: monospace;
+  font-weight: 700;
+  opacity: 0.18;
+  animation: flotte ease-in-out infinite alternate;
+}
+
+@keyframes flotte {
+  from { transform: translateY(0) rotate(-8deg); }
+  to   { transform: translateY(-100px) rotate(8deg); }
+}
+
+@media (max-width: 768px) {
+  .position:nth-child(n + 6) { display: none; }   /* moins de symboles sur mobile */
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .symbole { animation: none; }
+  .position { transition: none; }
+}

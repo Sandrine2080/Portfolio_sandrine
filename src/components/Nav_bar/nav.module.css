@@ -1,0 +1,118 @@
+
+.navbar{
+  display: flex;
+  top: 0;
+  left: 0;
+  position: fixed;
+  width: 100%;
+  z-index: 100;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(15, 10, 31, 0.6);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba (124, 58,237, 0.3);
+  padding: 24px ;
+  
+}
+
+.liens{
+ display: flex;
+ gap: 32px;
+ list-style: none;
+ margin: 0;
+ padding-right: 50px;
+}
+
+.liens a{
+  position: relative;
+  color: #F5F3FF;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.liens a::after{
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 0;
+  height: 2px;
+  background: #2DD4BF;
+  transition: width 0.3s;
+  color: #2DD4BF;
+}
+
+.liens a:hover::after{
+  width: 100%;
+} 
+
+.logo{
+  font-size: 30px;
+  font-weight:700 ;
+  text-decoration: none;
+  margin-left: 70px;
+  font-family: 'Times New Roman', Times, serif;
+  color: #F5F3FF;
+ 
+}
+
+.logo_dot{
+ font-size: 30px;
+ color: #2DD4BF;
+}
+
+.liens a.actif{
+  color: #2DD4BF;
+}
+
+.liens a.actif::after{
+  width: 100%;
+} 
+
+
+.burger {
+  display: none;               /* caché sur ordinateur */
+  flex-direction: column;
+  gap: 5px;
+  padding: 4px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.burger span {
+  width: 26px;
+  height: 2px;
+  background: #F5F3FF;
+  transition: transform 0.3s, opacity 0.3s;
+}
+
+/* les 3 traits deviennent une croix quand le menu est ouvert */
+.burger.ouvert span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+.burger.ouvert span:nth-child(2) { opacity: 0; }
+.burger.ouvert span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+@media (max-width: 768px) {
+  .burger { display: flex; }
+
+  .nav {
+    position: absolute;
+    top: 100%;                 /* juste sous la barre */
+    left: 0;
+    width: 100%;
+    max-height: 0;             /* fermé */
+    overflow: hidden;
+    background: rgba(15, 10, 31, 0.95);
+    backdrop-filter: blur(12px);
+    transition: max-height 0.4s;
+  }
+
+  .nav.ouvert { max-height: 400px; }   /* ouvert */
+
+  .liens {
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+    padding: 24px 0;
+  }
+}

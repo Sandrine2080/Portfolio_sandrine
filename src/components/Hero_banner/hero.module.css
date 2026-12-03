@@ -1,0 +1,128 @@
+.section{
+    overflow-x: hidden;
+}
+
+.contenu {
+    padding: 100px 150px 0; 
+    position:relative;
+    z-index: 1;
+    text-align: center;
+    width: 100%;
+    max-width: 900px;
+     
+}
+
+.hero{
+    justify-content: center;
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    color: #f5f3ff;
+    overflow: hidden;
+    position: relative;
+}
+
+.blobViolet, .blobMenthe{
+    position: absolute;
+    width: 400px;
+    height: 400px;
+    border-radius: 50%;
+    filter: blur(120px);
+    opacity: 0.5;
+}
+
+.blobViolet{
+    background: #7C3AED;
+    top: -100px;
+    left: -100px;
+}
+.blobMenthe{
+    background: #2DD4BF;
+    bottom: -100px;
+    right: -100px;
+}
+
+.titre{
+    font-size: clamp(2rem, 8vw, 4.4rem);
+    min-height: 2.5em;
+    background: linear-gradient(90deg, #7C3AED,#2DD4BF, #7C3AED);
+    background-size: 200% auto;
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    animation: defile 4s linear infinite;
+}
+
+@keyframes defile{
+    to {background-position: 200% center;}
+}
+
+.titre::after{
+    content: "|";
+    margin-left: 4px;
+    color: #2DD4BF;
+    animation: clignote 1s infinite;
+}
+
+@keyframes clignote{
+    50% {opacity: 0;}
+}
+
+.sousTitre{
+   font-size: clamp(1rem, 3.5vw, 1.5rem);  
+}
+.sousTitre{
+    min-height: 3em;
+    text-align: center;
+}
+
+.boutons{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;      /* remplace margin-left: 250px */
+    gap: 24px;
+    margin-top: 32px;
+    align-items: center;
+}
+
+.btnPrincipal, .btnSecondaire{
+    display: inline-block;
+    padding: 14px 28px;
+    border-radius: 999px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: transform 0.2s, box-shadow 0.3s, background 0.3s, color 0.3s;
+}
+
+.btnPrincipal{
+    background: linear-gradient(135deg, #7C3AED, #2DD4BF);
+    color: #fff;
+}
+
+.btnPrincipal:hover{
+    box-shadow: 0 10px 25px rgba(124, 58, 237, 0.5);   /* 25px, sans espace */
+    transform: translateY(-4px);
+}
+
+.btnSecondaire{
+    border: 1px solid #2DD4BF;
+    color: #2DD4BF;
+}
+
+.btnSecondaire:hover{
+    background: #2DD4BF;
+    color: #0F0A1F;
+    transform: translateY(-4px);
+}
+
+@media (max-width: 768px) {
+  .contenu { padding: 100px 6% 0; }
+  .titre { min-height: 3.5em; }          /* le titre passe sur 3 lignes */
+  .boutons {
+    flex-direction: column;
+    align-items: stretch;               /* boutons pleine largeur */
+    gap: 16px;
+  }
+  .btnPrincipal, .btnSecondaire { text-align: center; }
+}
