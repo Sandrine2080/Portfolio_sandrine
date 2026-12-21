@@ -1,6 +1,8 @@
 import gestionProjet from "../assets/GestionProjet.png"
 import poulaillier from "../assets/Poulallier.png"
 import hacker from "../assets/hackerLab.png"
+import hackdev from "../assets/hacker_dev.png"
+import proxi from "../assets/proxi_couv.png"
 
 
 
@@ -33,14 +35,34 @@ export const PROJETS = {
             titre : "Refonte de la page d'accueil de HackerLab",
             description : "Refonte UI de la page d'accueim du site HackerLab afin de moderniser son interface, d'améliorer sa hiérarchie visuelles et de proposer une expérience de navigation plus intuitive et attractive.",
             technologies : ["Figma", "UI Design"],
-            lien : "https://www.figma.com/proto/NxymOpu0szAKkItxhUQWeu/Portfolio_projects?node-id=327-10&viewport=-456%2C130%2C0.19&t=GnFTENgDPTByEf41-1&scaling=scale-down-width&content-scaling=fixed&starting-point-node-id=327%3A10&page-id=243%3A10",
+            lien : "../../public/docs_projets/hacker_news.pdf",
             image : hacker,
             libelle : "Voir le projet"
+        },
+
+        {
+            id:4,
+            titre : "ProxiService – Connecter clients et prestataires",
+            description : "Conception UI d'une plateforme intuitive facilitant la recherche de prestataires et la mise en relation avec des clients à la recherche de services adaptés à leurs besoins.",
+            technologies : ["Figma", "UI Design"],
+            lien : "../../public/docs_projets/ProxiService_maquette.pdf",
+            image : proxi,
+            libelle : "Voir le projet"
         }
+
     ],
     
 
     dev:[
+        {
+            id:5,
+            titre : "HackerLab : refonte de Hacker News",
+            description : "Refonte en français de la page d'accueil de Hacker News, d'après ma propre maquette. Un bouton « Avant » permet de comparer avec l'original.",
+            technologies : ["React", "CSS3"],
+            lien : "https://hackers-news-refonte.vercel.app/",
+            image : hackdev,
+            libelle : "Voir le site"
+        }
 
     ]
 }

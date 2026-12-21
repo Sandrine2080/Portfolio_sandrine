@@ -6,10 +6,11 @@ function Carte({titre, description, technologies=[], image, lien, libelle ="Voir
     HTML_CSS: "#e15c0e",
     Figma: "#fc7100",
     Illustrator: "#FF9A00",
-    React: "#61DAFB",
+    React: "#07a339",
     JavaScript: "#F7DF1E",
     Flutter: "#54C5F8",
     Blender: "#EA7600",
+    CSS3: "#fffb00",
     };
 
     return(
