@@ -35,7 +35,7 @@ export const PROJETS = {
             titre : "Refonte de la page d'accueil de HackerLab",
             description : "Refonte UI de la page d'accueim du site HackerLab afin de moderniser son interface, d'améliorer sa hiérarchie visuelles et de proposer une expérience de navigation plus intuitive et attractive.",
             technologies : ["Figma", "UI Design"],
-            lien : "../../public/docs_projets/hacker_news.pdf",
+            lien : "https://www.figma.com/proto/NxymOpu0szAKkItxhUQWeu/Portfolio_projects?node-id=367-570&viewport=-331%2C-855%2C0.22&t=TU8RqE3Vmqq7X3Rk-1&scaling=scale-down-width&content-scaling=fixed&starting-point-node-id=243%3A1354&page-id=243%3A10",
             image : hacker,
             libelle : "Voir le projet"
         },
